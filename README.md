@@ -80,7 +80,11 @@ LibraryReservationSystem/
 
 6. Run on http://localhost:8080/LibraryReservationSystem
 
+---
 
-   👨‍💻 Developed by
+## 📝 Branch Note
+
+This README was updated on `new-branch` with a small change.
+
+👨‍💻 Developed by
 Subhash Adhikari
-
